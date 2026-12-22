@@ -2,9 +2,17 @@
 
 > **Proyecto de práctica (no cliente real):** Muestra de portafolio para servicios de **Entrada de datos, Investigación web y Limpieza de hojas de cálculo**.
 
-[Excel](https://www.google.com/search?q=./Analisis_Herramientas_IA_Productividad_Corporativa_2026_v2.xlsx)  
+📥 **[Descargar Excel completo (`Analisis_Herramientas_IA_Productividad_Corporativa_2026_v2.xlsx`)](https://github.com/giosalma/muestra-investigacion-datos-ia/raw/main/Analisis_Herramientas_IA_Productividad_Corporativa_2026_v2.xlsx)**
 
-📥 **[Descargar archivo Excel completo (Analisis_Herramientas_IA_Productividad_Corporativa_2026_v2.xlsx)](https://www.google.com/search?q=./Analisis_Herramientas_IA_Productividad_Corporativa_2026_v2.xlsx)**
+---
+
+## Vista Previa
+
+### Resumen Ejecutivo (KPIs, tablas dinámicas y gráficos)
+[./Analisis_IA_Resumen_Ejecutivo.jpg]
+
+### Datos Crudos Simulados y Bitácora de Limpieza (*Antes vs. Después*)
+[./Analisis_IA_Datos_Crudos.jpg]
 
 ---
 
@@ -25,9 +33,9 @@ Capacidad para investigar en fuentes primarias sin inventar cifras, detectar y c
 
 ## Herramientas usadas
 
-* **Microsoft Excel:** Fórmulas dinámicas (`COUNTA`, `COUNTIF`, `COUNTIFS`, `AVERAGEIF`, `SEARCH`, `IFERROR`), validación de datos con listas desplegables, filtros, formato condicional/visual y gráficos nativos.
-* **Investigación web estructurada:** Consulta y contraste directo en páginas oficiales de precios y *Trust Centers* de cada proveedor (diciembre de 2026).
-* **Documentación y gobierno de datos:** Diccionario de campos, listas maestras y bitácora de remediación.
+- **Microsoft Excel:** Fórmulas dinámicas (`COUNTA`, `COUNTIF`, `COUNTIFS`, `AVERAGEIF`, `SEARCH`, `IFERROR`), validación de datos con listas desplegables, filtros, formato condicional/visual y gráficos nativos.
+- **Investigación web estructurada:** Consulta y contraste directo en páginas oficiales de precios y *Trust Centers* de cada proveedor (diciembre de 2026).
+- **Documentación y gobierno de datos:** Diccionario de campos, listas maestras y bitácora de remediación.
 
 ---
 
