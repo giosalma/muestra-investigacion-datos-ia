@@ -2,17 +2,17 @@
 
 > **Proyecto de práctica (no cliente real):** Muestra de portafolio para servicios de **Entrada de datos, Investigación web y Limpieza de hojas de cálculo**.
 
-📥 **[Descargar Excel completo (`Analisis_Herramientas_IA_Productividad_Corporativa_2026_v2.xlsx`)](https://github.com/giosalma/muestra-investigacion-datos-ia/raw/main/Analisis_Herramientas_IA_Productividad_Corporativa_2026_v2.xlsx)**
+📥 <a href="./Analisis_Herramientas_IA_Productividad_Corporativa_2026.xlsx"><strong>Descargar archivo Excel completo (Analisis_Herramientas_IA_Productividad_Corporativa_2026.xlsx)</strong></a>
 
 ---
 
 ## Vista Previa
 
 ### Resumen Ejecutivo (KPIs, tablas dinámicas y gráficos)
-[./Analisis_IA_Resumen_Ejecutivo.jpg]
+<img src="./Analisis_IA_Resumen_Ejecutivo.jpg" alt="Resumen Ejecutivo" width="100%">
 
 ### Datos Crudos Simulados y Bitácora de Limpieza (*Antes vs. Después*)
-[./Analisis_IA_Datos_Crudos.jpg]
+<img src="./Analisis_IA_Datos_Crudos.jpg" alt="Datos Crudos y Limpieza" width="100%">
 
 ---
 
